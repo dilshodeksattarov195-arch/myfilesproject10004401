@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderctringify",
+        "uuid": 37875006,
+        "checksum": "lw56pc"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
